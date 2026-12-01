@@ -1,1 +1,2 @@
 { "rewrites": [{ "source": "/(.*)", "path": "/index.html" }] }
+
