@@ -1,2 +1,9 @@
-{ "rewrites": [{ "source": "/(.*)", "path": "/index.html" }] }
 
+{
+  "rewrites": [
+    {
+      "source": "/(.*)",
+      "destination": "/index.html"
+    }
+  ]
+}
